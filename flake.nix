@@ -156,6 +156,7 @@
                   forceSSL = true;
                   enableACME = true;
                   acmeRoot = null;
+                  listenAddresses = [ "157.90.167.33" ];
 
                   extraConfig = ''
                     error_page 400 /400.html;
